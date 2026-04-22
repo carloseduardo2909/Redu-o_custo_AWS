@@ -1,0 +1,38 @@
+# RELATARIO DE Implementação DE Serviço AWS
+
+Data: [22/04/2026]
+Empresa: Abstergo Industries 
+Responsável: [Carlos Eduardo]
+
+## Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Carlos Eduardo. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos.
+
+## Descrição Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, são descritas as etapas do projeto:
+
+Etapa 1: 
+Nome da ferramenta: AWS Cost Explorer
+Foco da ferramenta: Monitoramento e análise de custos
+Descrição de caso de uso:
+O AWS Cost Explorer foi utilizado para identificar padrões de consumo e detectar recursos subutilizados ou desnecessários. Com base nos relatórios gerados, foi possível eliminar instâncias ociosas e ajustar o uso de recursos, reduzindo custos operacionais de forma imediata.
+
+Etapa 2: 
+Nome da ferramenta: AWS Compute Optimizer
+Foco da ferramenta: Otimização de recursos computacionais
+Descrição de caso de uso:
+O AWS Compute Optimizer analisou o uso de instâncias EC2 e sugeriu configurações mais adequadas (rightsizing). A empresa aplicou essas recomendações, reduzindo o tamanho de instâncias superdimensionadas e, consequentemente, diminuindo os custos com computação.
+
+Etapa 3: 
+Nome da ferramenta: AWS S3 Intelligent-Tiering
+Foco da ferramenta: Otimização de armazenamento
+Descrição de caso de uso:
+O uso do S3 Intelligent-Tiering permitiu a movimentação automática de dados entre camadas de armazenamento de menor custo, conforme o padrão de acesso. Isso eliminou a necessidade de gerenciamento manual e reduziu significativamente os custos com armazenamento de dados pouco acessados.
+
+
+
+## Conclusão
+A implementação de ferramentas na empresa [nome da empresa] tem como esperado a redução significativa de custos operacionais, maior controle financeiro sobre os recursos em nuvem e melhor aproveitamento da infraestrutura existente, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+Assinatura do Responsável pelo Projeto: arlos Eduardo
+
+[Carlos Eduardo]
